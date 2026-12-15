@@ -8,7 +8,7 @@ I am actively working on improving my skills in **Vulnerability Assessment and P
 
 ##  About Me
 
-- Security Engineer (2 years experience)  
+- Security Engineer (3 years experience)  
 -  Passionate about Cybersecurity & Ethical Hacking  
 -  Currently focusing on VAPT and real-world attack scenarios  
 ---
